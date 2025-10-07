@@ -21,9 +21,9 @@ public class FamousQuotes {
         System.out.print("Enter a number between 1 and 10: ");
         int choice = scanner.nextInt();
 
+
         if (choice >= 1 && choice <= 10) {
-            System.out.println("\nYour quote:");
-            System.out.println(quotes[choice - 1]);
+            System.out.println("Your quote is: " + quotes[choice - 1]);
         } else {
             System.out.println("Invalid choice. Please run the program again and choose between 1 and 10.");
         }
